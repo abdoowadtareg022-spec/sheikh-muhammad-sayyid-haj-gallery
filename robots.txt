@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdoowadtareg022-spec.github.io/sheikh-muhammad-sayyid-haj-gallery/sitemap.xml
