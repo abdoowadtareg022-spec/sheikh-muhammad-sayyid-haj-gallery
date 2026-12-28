@@ -1393,10 +1393,19 @@ html[data-theme="dark"] .filter-tab.is-active .filter-count {
   border-color: var(--border-strong);
 }
 
-.about-thumb-card img {
+.about-thumb-media {
+  position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.about-thumb-media img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  display: block;
 }
 
 .about-thumb-card span {
