@@ -1376,8 +1376,7 @@ html[data-theme="dark"] .filter-tab.is-active .filter-count {
 }
 
 .about-thumb-card {
-  display: flex;
-  flex-direction: column;
+  display: block;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -1402,6 +1401,8 @@ html[data-theme="dark"] .filter-tab.is-active .filter-count {
 }
 
 .about-thumb-media img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1409,6 +1410,7 @@ html[data-theme="dark"] .filter-tab.is-active .filter-count {
 }
 
 .about-thumb-card span {
+  display: block;
   padding: 11px 14px;
   font-size: 0.88rem;
   font-weight: 700;
