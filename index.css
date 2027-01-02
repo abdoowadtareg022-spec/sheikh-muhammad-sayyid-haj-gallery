@@ -631,7 +631,7 @@ html[data-theme="dark"] .filter-tab.is-active .filter-count {
   gap: 20px;
 }
 
-/* Portrait row (5 photos 9:16 — centered last row on every breakpoint!) */
+/* Portrait row (6 photos 9:16 — 6 on desktop, 3x2 tablet, 2x3 mobile!) */
 .portrait-grid {
   display: flex;
   flex-wrap: wrap;
@@ -640,8 +640,8 @@ html[data-theme="dark"] .filter-tab.is-active .filter-count {
 }
 
 .portrait-grid .photo-card {
-  flex: 0 0 calc((100% - 72px) / 5);
-  max-width: calc((100% - 72px) / 5);
+  flex: 0 0 calc((100% - 90px) / 6);
+  max-width: calc((100% - 90px) / 6);
 }
 
 .photo-card {
